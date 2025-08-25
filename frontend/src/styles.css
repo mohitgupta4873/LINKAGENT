@@ -1,0 +1,25 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light dark;
+}
+
+body {
+  @apply bg-slate-950 text-slate-100;
+}
+
+.card {
+  @apply rounded-2xl border border-slate-800 bg-slate-900/60 shadow-xl backdrop-blur;
+}
+
+.btn-primary {
+  @apply inline-flex items-center justify-center rounded-xl bg-gradient-to-r from-fuchsia-500 to-cyan-500 px-4 py-2 font-semibold text-white shadow hover:opacity-90;
+}
+
+.input {
+  @apply w-full rounded-xl border border-slate-700 bg-slate-900 px-3 py-2 text-slate-100 placeholder-slate-400 focus:border-cyan-500 focus:outline-none;
+}
+
+
